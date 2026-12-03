@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-02T06:34:33.794Z",
-  "table_count": 1310,
+  "last_run": "2026-12-03T11:00:13.306Z",
+  "table_count": 1311,
   "tables": {
     "ABI01": {
       "name": "Annual Business Inquiry: results by industry sector",
@@ -59855,6 +59855,70 @@
       "product_code": "JRVJ",
       "rows": 216
     },
+    "GOODJOBSGJC": {
+      "name": "Employee jobs meeting the Good Jobs criteria",
+      "updated": "2026-12-02",
+      "categories": {
+        "STATISTIC": {
+          "category": {
+            "index": "PER_GJC",
+            "label": {
+              "PER_GJC": "Percentage of employee jobs meeting Good Jobs criteria"
+            },
+            "unit": {
+              "PER_GJC": {
+                "decimals": 1,
+                "label": "%",
+                "position": "end"
+              }
+            }
+          },
+          "label": "Statistic"
+        },
+        "TLIST(A1)": {
+          "category": {
+            "index": ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+            "label": {
+              "2017": "2017",
+              "2018": "2018",
+              "2019": "2019",
+              "2020": "2020",
+              "2021": "2021",
+              "2022": "2022",
+              "2023": "2023",
+              "2024": "2024",
+              "2025": "2025",
+              "2026": "2026"
+            }
+          },
+          "label": "Year"
+        },
+        "GJC": {
+          "category": {
+            "index": ["1", "2", "3", "4"],
+            "label": {
+              "1": "Permanent contract",
+              "2": "Non zero-hours contract",
+              "3": "Earns at least the Real Living Wage",
+              "4": "Good Jobs rate"
+            }
+          },
+          "label": "Good Jobs criteria"
+        }
+      },
+      "statistics": {
+        "PER_GJC": "Percentage of employee jobs meeting Good Jobs criteria"
+      },
+      "time": "TLIST(A1)",
+      "time_series": ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "theme": "Work, pay and benefits",
+      "theme_code": 72,
+      "subject": "Jobs, redundancies and vacancies",
+      "subject_code": 161,
+      "product": "Jobs",
+      "product_code": "JRVJ",
+      "rows": 40
+    },
     "GPPRACPATAA": {
       "name": "GPs Practices and Registered Patients",
       "updated": "2026-07-31",
@@ -115706,7 +115770,7 @@
     },
     "LPSHPI01": {
       "name": "House Price Index and Standardised Price",
-      "updated": "2026-11-25",
+      "updated": "2026-12-02",
       "categories": {
         "STATISTIC": {
           "category": {
@@ -161875,7 +161939,7 @@
     },
     "RDLENGLGD": {
       "name": "Road Lengths by Class",
-      "updated": "2025-11-26",
+      "updated": "2026-12-02",
       "categories": {
         "STATISTIC": {
           "category": {
@@ -161901,14 +161965,15 @@
         },
         "TLIST(A1)": {
           "category": {
-            "index": ["2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25"],
+            "index": ["2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25", "2025/26"],
             "label": {
               "2019/20": "2019/20",
               "2020/21": "2020/21",
               "2021/22": "2021/22",
               "2022/23": "2022/23",
               "2023/24": "2023/24",
-              "2024/25": "2024/25"
+              "2024/25": "2024/25",
+              "2025/26": "2025/26"
             }
           },
           "label": "Financial Year"
@@ -161962,14 +162027,14 @@
         "PCTLGTH": "Percentage of total length of road class"
       },
       "time": "TLIST(A1)",
-      "time_series": ["2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25"],
+      "time_series": ["2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25", "2025/26"],
       "theme": "Transport, environment and climate change",
       "theme_code": 71,
       "subject": "Road network",
       "subject_code": 157,
       "product": "Road lengths",
       "product_code": "RNRL",
-      "rows": 1008
+      "rows": 1176
     },
     "REDCONAA": {
       "name": "Redundancies Confirmed",
@@ -169074,7 +169139,7 @@
     },
     "SCANNERLGD": {
       "name": "Condition of Roads by Roads Class",
-      "updated": "2025-11-26",
+      "updated": "2026-12-02",
       "categories": {
         "STATISTIC": {
           "category": {
@@ -169106,14 +169171,15 @@
         },
         "TLIST(A1)": {
           "category": {
-            "index": ["2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25"],
+            "index": ["2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25", "2025/26"],
             "label": {
               "2019/20": "2019/20",
               "2020/21": "2020/21",
               "2021/22": "2021/22",
               "2022/23": "2022/23",
               "2023/24": "2023/24",
-              "2024/25": "2024/25"
+              "2024/25": "2024/25",
+              "2025/26": "2025/26"
             }
           },
           "label": "Financial Year"
@@ -169164,18 +169230,18 @@
         "POOR": "Poor"
       },
       "time": "TLIST(A1)",
-      "time_series": ["2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25"],
+      "time_series": ["2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25", "2025/26"],
       "theme": "Transport, environment and climate change",
       "theme_code": 71,
       "subject": "Road network",
       "subject_code": 157,
       "product": "Road condition",
       "product_code": "RNRC",
-      "rows": 648
+      "rows": 756
     },
     "SDILGD": {
       "name": "Surface Defects Instructed",
-      "updated": "2025-11-26",
+      "updated": "2026-12-02",
       "categories": {
         "STATISTIC": {
           "category": {
@@ -169195,14 +169261,15 @@
         },
         "TLIST(A1)": {
           "category": {
-            "index": ["2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25"],
+            "index": ["2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25", "2025/26"],
             "label": {
               "2019/20": "2019/20",
               "2020/21": "2020/21",
               "2021/22": "2021/22",
               "2022/23": "2022/23",
               "2023/24": "2023/24",
-              "2024/25": "2024/25"
+              "2024/25": "2024/25",
+              "2025/26": "2025/26"
             }
           },
           "label": "Financial Year"
@@ -169240,18 +169307,18 @@
         "SDI": "Surface Defects Instructed"
       },
       "time": "TLIST(A1)",
-      "time_series": ["2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25"],
+      "time_series": ["2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25", "2025/26"],
       "theme": "Transport, environment and climate change",
       "theme_code": 71,
       "subject": "Road network",
       "subject_code": 157,
       "product": "Road surface defects",
       "product_code": "RNRSD",
-      "rows": 72
+      "rows": 84
     },
     "SDILGDCLASS": {
       "name": "Surface defects instructed",
-      "updated": "2026-07-01",
+      "updated": "2026-12-02",
       "categories": {
         "STATISTIC": {
           "category": {
@@ -169271,9 +169338,10 @@
         },
         "TLIST(A1)": {
           "category": {
-            "index": "2024/25",
+            "index": ["2024/25", "2025/26"],
             "label": {
-              "2024/25": "2024/25"
+              "2024/25": "2024/25",
+              "2025/26": "2025/26"
             }
           },
           "label": "Financial year"
@@ -169325,14 +169393,14 @@
         "SDI": "Surface defects instructed"
       },
       "time": "TLIST(A1)",
-      "time_series": "2024/25",
+      "time_series": ["2024/25", "2025/26"],
       "theme": "Transport, environment and climate change",
       "theme_code": 71,
       "subject": "Road network",
       "subject_code": 157,
       "product": "Road surface defects",
       "product_code": "RNRSD",
-      "rows": 72
+      "rows": 144
     },
     "SDRAAACMAA": {
       "name": "Standardised Death Rate - All Cause",
@@ -169762,7 +169830,7 @@
     },
     "SDRLGD": {
       "name": "Surface Defects Repaired",
-      "updated": "2025-11-26",
+      "updated": "2026-12-02",
       "categories": {
         "STATISTIC": {
           "category": {
@@ -169782,14 +169850,15 @@
         },
         "TLIST(A1)": {
           "category": {
-            "index": ["2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25"],
+            "index": ["2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25", "2025/26"],
             "label": {
               "2019/20": "2019/20",
               "2020/21": "2020/21",
               "2021/22": "2021/22",
               "2022/23": "2022/23",
               "2023/24": "2023/24",
-              "2024/25": "2024/25"
+              "2024/25": "2024/25",
+              "2025/26": "2025/26"
             }
           },
           "label": "Financial Year"
@@ -169827,18 +169896,18 @@
         "SDRLGD": "Surface Defects Repaired"
       },
       "time": "TLIST(A1)",
-      "time_series": ["2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25"],
+      "time_series": ["2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25", "2025/26"],
       "theme": "Transport, environment and climate change",
       "theme_code": 71,
       "subject": "Road network",
       "subject_code": 157,
       "product": "Road surface defects",
       "product_code": "RNRSD",
-      "rows": 72
+      "rows": 84
     },
     "SDRLGDCLASS": {
       "name": "Surface defects repaired",
-      "updated": "2026-07-01",
+      "updated": "2026-12-02",
       "categories": {
         "STATISTIC": {
           "category": {
@@ -169858,9 +169927,10 @@
         },
         "TLIST(A1)": {
           "category": {
-            "index": "2024/25",
+            "index": ["2024/25", "2025/26"],
             "label": {
-              "2024/25": "2024/25"
+              "2024/25": "2024/25",
+              "2025/26": "2025/26"
             }
           },
           "label": "Financial year"
@@ -169912,14 +169982,14 @@
         "SDR": "Surface defects repaired"
       },
       "time": "TLIST(A1)",
-      "time_series": "2024/25",
+      "time_series": ["2024/25", "2025/26"],
       "theme": "Transport, environment and climate change",
       "theme_code": 71,
       "subject": "Road network",
       "subject_code": 157,
       "product": "Road surface defects",
       "product_code": "RNRSD",
-      "rows": 72
+      "rows": 144
     },
     "SDROECDAA": {
       "name": "Standardised Death rate for Avoidable, Treatable and Preventable Causes",
