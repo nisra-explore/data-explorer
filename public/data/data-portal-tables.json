@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-04T17:45:12.997Z",
+  "last_run": "2026-12-07T22:31:22.636Z",
   "table_count": 1310,
   "tables": {
     "ABI01": {
@@ -129371,7 +129371,7 @@
     },
     "NIETS01": {
       "name": "NIETS: Trade by REU and ROW Country",
-      "updated": "2026-11-26",
+      "updated": "2026-12-07",
       "categories": {
         "STATISTIC": {
           "category": {
@@ -129442,7 +129442,7 @@
         },
         "REU_ROW_COUNTRY": {
           "category": {
-            "index": ["DEU", "FRA", "BEL", "LUX", "NLD", "ITA", "DNK", "PRT", "ESP", "GRC", "AUT", "SWE", "FIN", "CYP", "CZE", "EST", "HUN", "LVA", "LTU", "MLT", "POL", "SVK", "SVN", "BGR", "ROU", "HRV", "CHE", "TUR", "EPE", "NOR", "RUS", "XPE", "TTN", "USA", "CAN", "MEX", "XTN", "TVC", "BRA", "ARG", "CHL", "XVC", "TRM", "SAU", "ISR", "JOR", "LBN", "SYR", "KWT", "OMN", "QAT", "ARE", "BHR", "XRM", "TSA", "JPN", "CHN", "HKG", "IND", "KOR", "SGP", "MYS", "THA", "IDN", "PHL", "VNM", "TWN", "XSA", "TQA", "ZAF", "EGY", "XQA", "AUS", "NZL", "XRW"],
+            "index": ["DEU", "FRA", "BEL", "LUX", "NLD", "ITA", "DNK", "PRT", "ESP", "GRC", "AUT", "SWE", "FIN", "CYP", "CZE", "EST", "HUN", "LVA", "LTU", "MLT", "POL", "SVK", "SVN", "BGR", "ROU", "HRV", "CHE", "TUR", "EPE", "NOR", "RUS", "XPE", "USA", "CAN", "MEX", "XTN", "BRA", "ARG", "CHL", "XVC", "SAU", "ISR", "JOR", "LBN", "SYR", "KWT", "OMN", "QAT", "ARE", "BHR", "XRM", "JPN", "CHN", "HKG", "IND", "KOR", "SGP", "MYS", "THA", "IDN", "PHL", "VNM", "TWN", "XSA", "ZAF", "EGY", "XQA", "AUS", "NZL", "XRW"],
             "label": {
               "DEU": "Germany",
               "FRA": "France",
@@ -129476,17 +129476,14 @@
               "NOR": "Norway",
               "RUS": "Russia",
               "XPE": "Europe Other",
-              "TTN": "North America Total",
               "USA": "USA",
               "CAN": "Canada",
               "MEX": "Mexico",
               "XTN": "North America Other",
-              "TVC": "Central and South America Total",
               "BRA": "Brazil",
               "ARG": "Argentina",
               "CHL": "Chile",
               "XVC": "Central and South America Other",
-              "TRM": "Middle East Total",
               "SAU": "Saudi Arabia",
               "ISR": "Israel",
               "JOR": "Jordan",
@@ -129498,7 +129495,6 @@
               "ARE": "UAE",
               "BHR": "Bahrain",
               "XRM": "Middle East Other",
-              "TSA": "Asia Total",
               "JPN": "Japan",
               "CHN": "China",
               "HKG": "Hong Kong",
@@ -129512,7 +129508,6 @@
               "VNM": "Vietnam",
               "TWN": "Taiwan",
               "XSA": "Asia Other",
-              "TQA": "Africa Total",
               "ZAF": "South Africa",
               "EGY": "Egypt",
               "XQA": "Africa Other",
@@ -129538,7 +129533,7 @@
       "subject_code": 128,
       "product": "Trade",
       "product_code": "TTRADE",
-      "rows": 9000
+      "rows": 8400
     },
     "NIETS02": {
       "name": "NIETS: Trade in goods and services",
