@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-09T23:54:59.659Z",
-  "table_count": 1311,
+  "last_run": "2026-12-11T02:21:11.890Z",
+  "table_count": 1313,
   "tables": {
     "ABI01": {
       "name": "Annual Business Inquiry: results by industry sector",
@@ -187259,6 +187259,193 @@
       "product": "Deaths",
       "product_code": "BDMD",
       "rows": 3192
+    },
+    "WMMEQ": {
+      "name": "Most pressing issues in day-to-day lives",
+      "updated": "2026-12-10",
+      "categories": {
+        "STATISTIC": {
+          "category": {
+            "index": "PER_16+",
+            "label": {
+              "PER_16+": "Percentage of people aged 16 and over"
+            },
+            "unit": {
+              "PER_16+": {
+                "decimals": 0,
+                "label": "%",
+                "position": "end"
+              }
+            }
+          },
+          "label": "Statistic"
+        },
+        "TLIST(A1)": {
+          "category": {
+            "index": "2025/26",
+            "label": {
+              "2025/26": "2025/26"
+            }
+          },
+          "label": "Financial year"
+        },
+        "EQGRP": {
+          "category": {
+            "index": ["N92000002", "EQ102", "EQ111", "EQ112", "EQ113", "EQ114", "EQ105", "EQ106", "EQ201", "EQ202", "EQ301", "EQ302", "EQ303", "EQ304", "EQ305", "EQ401", "EQ402", "EQ501", "EQ502", "EQ503", "EQ504", "EQ601", "EQ602", "EQ701", "EQ702", "EQ1001", "EQ1002", "1", "2", "3", "4", "5", "URBAN", "RURAL"],
+            "label": {
+              "N92000002": "Northern Ireland",
+              "EQ102": "Age - 16-24",
+              "EQ111": "Age - 25-34",
+              "EQ112": "Age - 35-44",
+              "EQ113": "Age - 45-54",
+              "EQ114": "Age - 55-64",
+              "EQ105": "Age - 65-74",
+              "EQ106": "Age - 75+",
+              "EQ201": "Sex - Female",
+              "EQ202": "Sex - Male",
+              "EQ301": "Marital Status - Single",
+              "EQ302": "Marital Status - Married/Civil partnership",
+              "EQ303": "Marital Status - Separated",
+              "EQ304": "Marital Status - Divorced",
+              "EQ305": "Marital Status - Widowed",
+              "EQ401": "Disability - Disabled",
+              "EQ402": "Disability - Not disabled",
+              "EQ501": "Religion - Catholic",
+              "EQ502": "Religion - Protestant and other Christian",
+              "EQ503": "Religion - Other",
+              "EQ504": "Religion - No religion",
+              "EQ601": "Sexual Orientation - Straight or heterosexual",
+              "EQ602": "Sexual Orientation - Gay, lesbian, bisexual or other",
+              "EQ701": "Dependants - Has dependants",
+              "EQ702": "Dependants - Does not have dependants",
+              "EQ1001": "Ethnic group - White",
+              "EQ1002": "Ethnic group - Other",
+              "1": "Quintile 1 - most deprived",
+              "2": "Quintile 2",
+              "3": "Quintile 3",
+              "4": "Quintile 4",
+              "5": "Quintile 5 - least deprived",
+              "URBAN": "Urban",
+              "RURAL": "Rural"
+            }
+          },
+          "label": "Equality group"
+        },
+        "MPI": {
+          "category": {
+            "index": ["1", "2", "3", "4", "5", "6", "7", "8"],
+            "label": {
+              "1": "Health",
+              "2": "Personal finances",
+              "3": "Access to public services",
+              "4": "Personal safety and crime",
+              "5": "The environment",
+              "6": "Social inequalities",
+              "7": "Education",
+              "8": "Any other pressing issue including 'none' or refused"
+            }
+          },
+          "label": "Most pressing issue"
+        }
+      },
+      "statistics": {
+        "PER_16+": "Percentage of people aged 16 and over"
+      },
+      "time": "TLIST(A1)",
+      "time_series": "2025/26",
+      "theme": "People and communities",
+      "theme_code": 70,
+      "subject": "Public attitudes",
+      "subject_code": 174,
+      "product": "Public priorities",
+      "product_code": "PAPP",
+      "rows": 272
+    },
+    "WMMLGD": {
+      "name": "Most pressing issues in day-to-day lives",
+      "updated": "2026-12-10",
+      "categories": {
+        "STATISTIC": {
+          "category": {
+            "index": "PER_16+",
+            "label": {
+              "PER_16+": "Percentage of people aged 16 and over"
+            },
+            "unit": {
+              "PER_16+": {
+                "decimals": 0,
+                "label": "%",
+                "position": "end"
+              }
+            }
+          },
+          "label": "Statistic"
+        },
+        "TLIST(A1)": {
+          "category": {
+            "index": "2025/26",
+            "label": {
+              "2025/26": "2025/26"
+            }
+          },
+          "label": "Financial Year"
+        },
+        "LGD2014": {
+          "category": {
+            "index": ["N09000001", "N09000002", "N09000003", "N09000004", "N09000005", "N09000006", "N09000007", "N09000008", "N09000009", "N09000010", "N09000011"],
+            "label": {
+              "N09000001": "Antrim and Newtownabbey",
+              "N09000002": "Armagh City, Banbridge and Craigavon",
+              "N09000003": "Belfast",
+              "N09000004": "Causeway Coast and Glens",
+              "N09000005": "Derry City and Strabane",
+              "N09000006": "Fermanagh and Omagh",
+              "N09000007": "Lisburn and Castlereagh",
+              "N09000008": "Mid and East Antrim",
+              "N09000009": "Mid Ulster",
+              "N09000010": "Newry, Mourne and Down",
+              "N09000011": "Ards and North Down"
+            }
+          },
+          "label": "Local Government District",
+          "link": {
+            "enclosure": [
+              {
+                "type": "application/geo+json",
+                "href": "https://ws-data.nisra.gov.uk/public/api.static/PxStat.Data.GeoMap_API.Read/450c0bbfce9cc5595a6142e35c589ba5"
+              }
+            ]
+          }
+        },
+        "MPI": {
+          "category": {
+            "index": ["1", "2", "3", "4", "5", "6", "7", "8"],
+            "label": {
+              "1": "Health",
+              "2": "Personal finances",
+              "3": "Access to public services",
+              "4": "Personal safety and crime",
+              "5": "The environment",
+              "6": "Social inequalities",
+              "7": "Education",
+              "8": "Any other pressing issue including 'none' or refused"
+            }
+          },
+          "label": "Most pressing issue"
+        }
+      },
+      "statistics": {
+        "PER_16+": "Percentage of people aged 16 and over"
+      },
+      "time": "TLIST(A1)",
+      "time_series": "2025/26",
+      "theme": "People and communities",
+      "theme_code": 70,
+      "subject": "Public attitudes",
+      "subject_code": 174,
+      "product": "Public priorities",
+      "product_code": "PAPP",
+      "rows": 88
     },
     "WORRYCRIMEEQ": {
       "name": "Worry about crime",
