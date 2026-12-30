@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-29T22:38:49.939Z",
-  "table_count": 1342,
+  "last_run": "2026-12-30T16:51:30.377Z",
+  "table_count": 1344,
   "tables": {
     "ABI01": {
       "name": "Annual Business Inquiry: results by industry sector",
@@ -114439,6 +114439,95 @@
       "product_code": "HILEGH",
       "rows": 494
     },
+    "LE65AA24": {
+      "name": "Life expectancy at age 65",
+      "updated": "2026-12-30",
+      "categories": {
+        "STATISTIC": {
+          "category": {
+            "index": "LE65",
+            "label": {
+              "LE65": "Life expectancy at age 65"
+            },
+            "unit": {
+              "LE65": {
+                "decimals": 1,
+                "label": "Years",
+                "position": "end"
+              }
+            }
+          },
+          "label": "Statistic"
+        },
+        "TLIST(A1)": {
+          "category": {
+            "index": ["2022-24", "2023-25"],
+            "label": {
+              "2022-24": "2022-24",
+              "2023-25": "2023-25"
+            }
+          },
+          "label": "Grouped year"
+        },
+        "AA2024": {
+          "category": {
+            "index": ["N05000001", "N05000002", "N05000003", "N05000004", "N05000005", "N05000006", "N05000007", "N05000008", "N05000009", "N05000010", "N05000011", "N05000012", "N05000013", "N05000014", "N05000015", "N05000016", "N05000017", "N05000018", "N92000002"],
+            "label": {
+              "N05000001": "Belfast East",
+              "N05000002": "Belfast North",
+              "N05000003": "Belfast South and Mid Down",
+              "N05000004": "Belfast West",
+              "N05000005": "East Antrim",
+              "N05000006": "East Londonderry",
+              "N05000007": "Fermanagh and South Tyrone",
+              "N05000008": "Foyle",
+              "N05000009": "Lagan Valley",
+              "N05000010": "Mid Ulster",
+              "N05000011": "Newry and Armagh",
+              "N05000012": "North Antrim",
+              "N05000013": "North Down",
+              "N05000014": "South Antrim",
+              "N05000015": "South Down",
+              "N05000016": "Strangford",
+              "N05000017": "Upper Bann",
+              "N05000018": "West Tyrone",
+              "N92000002": "Northern Ireland"
+            }
+          },
+          "label": "Assembly Area (2024)",
+          "link": {
+            "enclosure": [
+              {
+                "type": "application/geo+json",
+                "href": "https://ws-data.nisra.gov.uk/public/api.static/PxStat.Data.GeoMap_API.Read/1f52886d97fa83e591e53113149373a2"
+              }
+            ]
+          }
+        },
+        "SEX": {
+          "category": {
+            "index": ["1", "2"],
+            "label": {
+              "1": "Females",
+              "2": "Males"
+            }
+          },
+          "label": "Sex"
+        }
+      },
+      "statistics": {
+        "LE65": "Life expectancy at age 65"
+      },
+      "time": "TLIST(A1)",
+      "time_series": ["2022-24", "2023-25"],
+      "theme": "Health and social care",
+      "theme_code": 6,
+      "subject": "Health inequalities",
+      "subject_code": 8,
+      "product": "Life expectancy and general health",
+      "product_code": "HILEGH",
+      "rows": 76
+    },
     "LE65DEA": {
       "name": "Life expectancy at age 65",
       "updated": "2026-04-01",
@@ -114875,6 +114964,95 @@
       "product": "Life expectancy and general health",
       "product_code": "HILEGH",
       "rows": 570
+    },
+    "LEAA24": {
+      "name": "Life expectancy at birth",
+      "updated": "2026-12-30",
+      "categories": {
+        "STATISTIC": {
+          "category": {
+            "index": "LEbirth",
+            "label": {
+              "LEbirth": "Life expectancy at birth"
+            },
+            "unit": {
+              "LEbirth": {
+                "decimals": 1,
+                "label": "Years",
+                "position": "end"
+              }
+            }
+          },
+          "label": "Statistic"
+        },
+        "TLIST(A1)": {
+          "category": {
+            "index": ["2022-24", "2023-25"],
+            "label": {
+              "2022-24": "2022-24",
+              "2023-25": "2023-25"
+            }
+          },
+          "label": "Grouped year"
+        },
+        "AA2024": {
+          "category": {
+            "index": ["N05000001", "N05000002", "N05000003", "N05000004", "N05000005", "N05000006", "N05000007", "N05000008", "N05000009", "N05000010", "N05000011", "N05000012", "N05000013", "N05000014", "N05000015", "N05000016", "N05000017", "N05000018", "N92000002"],
+            "label": {
+              "N05000001": "Belfast East",
+              "N05000002": "Belfast North",
+              "N05000003": "Belfast South and Mid Down",
+              "N05000004": "Belfast West",
+              "N05000005": "East Antrim",
+              "N05000006": "East Londonderry",
+              "N05000007": "Fermanagh and South Tyrone",
+              "N05000008": "Foyle",
+              "N05000009": "Lagan Valley",
+              "N05000010": "Mid Ulster",
+              "N05000011": "Newry and Armagh",
+              "N05000012": "North Antrim",
+              "N05000013": "North Down",
+              "N05000014": "South Antrim",
+              "N05000015": "South Down",
+              "N05000016": "Strangford",
+              "N05000017": "Upper Bann",
+              "N05000018": "West Tyrone",
+              "N92000002": "Northern Ireland"
+            }
+          },
+          "label": "Assembly Area (2024)",
+          "link": {
+            "enclosure": [
+              {
+                "type": "application/geo+json",
+                "href": "https://ws-data.nisra.gov.uk/public/api.static/PxStat.Data.GeoMap_API.Read/1f52886d97fa83e591e53113149373a2"
+              }
+            ]
+          }
+        },
+        "SEX": {
+          "category": {
+            "index": ["1", "2"],
+            "label": {
+              "1": "Females",
+              "2": "Males"
+            }
+          },
+          "label": "Sex"
+        }
+      },
+      "statistics": {
+        "LEbirth": "Life expectancy at birth"
+      },
+      "time": "TLIST(A1)",
+      "time_series": ["2022-24", "2023-25"],
+      "theme": "Health and social care",
+      "theme_code": 6,
+      "subject": "Health inequalities",
+      "subject_code": 8,
+      "product": "Life expectancy and general health",
+      "product_code": "HILEGH",
+      "rows": 76
     },
     "LEDEA": {
       "name": "Life expectancy at birth",
